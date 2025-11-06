@@ -28,7 +28,6 @@ android {
 
     defaultConfig {
         minSdk = libs.versions.minSdk.get().toInt()
-        targetSdk = 36
         testInstrumentationRunner = "com.android.developers.testing.AndroidifyTestRunner"
         consumerProguardFiles("proguard-rules.pro")
     }
@@ -52,6 +51,12 @@ android {
         resources {
             excludes.add("META-INF/versions/9/OSGI-INF/MANIFEST.MF")
         }
+    }
+    lint {
+        targetSdk = 36
+    }
+    testOptions {
+        targetSdk = 36
     }
 }
 

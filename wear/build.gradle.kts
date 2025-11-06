@@ -59,6 +59,7 @@ android {
             res.srcDirs(layout.buildDirectory.file("generated/wfTokenRes/debug/res/"))
         }
     }
+
 }
 
 configurations {
