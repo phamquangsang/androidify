@@ -7,7 +7,7 @@
         <action>In the list of photos, select a portrait photo of a man wearing sun glasses and white shirt</action>
         <action>in the color palette select the blue color</action>
         <action>tap on Start transformation</action>
-        <action>Wait util you see the segmented button contain "Photo" and "Bot" then verify that "Bot" section is selected</action>
+        <action>Wait until you see the segmented button contain "Photo" and "Bot" then verify that "Bot" section is selected</action>
         <action>Verify that the photo of a figure that wearing sun glasses is displayed</action>
         <action>Tab on the segment "Photo"</action>
         <action>Verify that the original photo of a man wearing sun glasses and white shirt is displayed</action>
