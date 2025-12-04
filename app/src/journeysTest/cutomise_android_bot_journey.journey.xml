@@ -1,15 +1,16 @@
-<?xml version="1.0" encoding="utf-8"?>
-<journey name="Customise Android bot Journey">
-    <description xml:space="preserve">A Journey that tests logic to upload photo and select color for your android bot</description>
+<journey name="">
+    <description xml:space="preserve">Verify that the login screen validates email format correctly.</description>
+
     <actions xml:space="preserve">
-        <action>Tap on the "Let's Go" button and wait until you can see the "Choose Photo" button</action>
-        <action>Tap on the "Choose photo" button to open the photo picker</action>
-        <action>In the list of photos, select a portrait photo of a man wearing sun glasses and white shirt</action>
-        <action>in the color palette select the blue color</action>
-        <action>tap on Start transformation</action>
-        <action>Wait until you see the segmented button contain "Photo" and "Bot" then verify that "Bot" section is selected</action>
-        <action>Verify that the photo of a figure that wearing sun glasses is displayed</action>
-        <action>Tab on the segment "Photo"</action>
-        <action>Verify that the original photo of a man wearing sun glasses and white shirt is displayed</action>
+        <action>Click on the "Let's Go" button</action>
+        <action>Click on the "Choose Photo" button to open the gallery</action>
+        <action>In the gallery, select the photo of a man wearing sunglasses</action>
+        <action>In the color palette select the blue color</action>
+        <action>Click on Start transformation button</action>
+        <action>Wait until you see the segmented button</action>
+        <action>Verify that "Bot" section is selected</action>
+        <action>Verify that the photo of a figure that wearing sunglasses is displayed</action>
+        <action>Click on the segment "Photo"</action>
+        <action>Verify that the original photo of a man wearing sunglasses is displayed</action>
         </actions>
 </journey>
